@@ -16,3 +16,9 @@ dist/
 .DS_Store
 Thumbs.db
 attension_env/
+
+# Private data - never commit (see the *.example.json files instead)
+email_config.json
+users.json
+exam_records.csv
+question_history.json

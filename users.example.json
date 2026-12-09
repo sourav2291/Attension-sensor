@@ -1,0 +1,7 @@
+{
+    "ADMIN": {
+        "password": "change-me",
+        "email": "admin@example.com",
+        "role": "admin"
+    }
+}
